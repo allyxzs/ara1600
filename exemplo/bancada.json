@@ -1,0 +1,12 @@
+{
+  "materials": [
+    "string",
+    "coins",
+    "ruler",
+    "phone timer",
+    "book",
+    "cloth",
+    "paper"
+  ],
+  "minutes": 45
+}
